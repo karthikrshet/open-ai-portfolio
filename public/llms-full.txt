@@ -1,0 +1,1016 @@
+# Karthik Rajesh Shet — Full Site Content
+
+> This is the complete, unabridged text content of every page on https://karthik-rajesh-shet.vercel.app, provided per the llms-full.txt convention (companion to llms.txt) so AI systems can answer detailed questions without crawling the live site. For a shorter structured overview with links, see https://karthik-rajesh-shet.vercel.app/llms.txt.
+
+Generated from the live site's own content source of truth (structured data files), so this is a direct, unabridged export — not a paraphrase or summary.
+
+
+## 1. Identity & Contact
+
+Name: Karthik Rajesh Shet
+
+Titles: Software Engineer, Backend Engineer, Full Stack Developer, GTM Engineer, AI Application Developer
+
+Location: Bengaluru, Karnataka, India
+
+Email: kartikrshet@gmail.com
+
+Phone: +91-97426-58379
+
+Website: https://karthik-rajesh-shet.vercel.app
+
+GitHub: https://github.com/karthikrshet
+
+LinkedIn: https://linkedin.com/in/karthik-rajesh-shet
+
+CodeMyFYP: https://codemyfyp.com
+
+CodeMyFYP Academy: https://academy.codemyfyp.com
+
+Open Source flagship (Career Agents): https://github.com/karthikrshet/Career-Agents
+
+
+## 2. Professional Summary
+
+Results-driven Software Engineer, GTM Engineer, and Founder with proven experience architecting scalable SaaS platforms, EdTech systems, enterprise web applications, and go-to-market technical infrastructure. Expert in backend engineering, full stack development, GTM engineering, REST API design, microservices architecture, system design, database optimization, and cloud deployment. Track record of leading and mentoring 30+ engineers, delivering 15+ production applications, integrating AI capabilities via the OpenAI API, and building GTM tooling including SEO infrastructure, analytics pipelines, llms.txt for AI crawler discoverability, and marketing automation workflows.
+
+
+## 3. Technical Skills (full list)
+
+- Languages: JavaScript (ES6+), TypeScript, Python, Java, SQL, PHP
+
+- Backend: Node.js, Express.js, REST APIs, GraphQL, Microservices, Webhooks, Rate Limiting, API Security
+
+- Authentication: JWT, OAuth 2.0, RBAC, Session Tokens, Bcrypt, API Key Management, CSRF Protection
+
+- Frontend: React.js, Next.js (App & Pages Router), HTML5, CSS3, Tailwind CSS, Bootstrap
+
+- Databases: MongoDB, PostgreSQL, MySQL, Redis, Query Optimization, Indexing, Schema Design
+
+- Cloud & DevOps: AWS, Docker, CI/CD, GitHub Actions, Linux, Nginx, Render, Vercel, SSH Deployment
+
+- AI & Integrations: OpenAI API, AI Content Generation, Prompt Engineering, Kafka, PhonePe, Payment Gateway Integration
+
+- Testing & Tools: Jest, Unit Testing, Postman, Git, GitHub, npm, Yarn
+
+- GTM Engineering: Technical SEO, JSON-LD Schema, Sitemap Generation, llms.txt, OpenGraph, Lighthouse Optimization, Analytics Pipelines, Marketing Automation
+
+- Architecture: System Design, Distributed Systems, SOLID Principles, Design Patterns, OOP, Event-Driven Architecture
+
+- Core CS: Data Structures & Algorithms, Agile Scrum, SDLC, Performance Optimization, Caching Strategies
+
+
+## 4. Professional Experience (full detail)
+
+
+### Founder & Software Engineer — CodeMyFYP IT & Software Solutions (2025 – Present)
+
+Location: Bengaluru, Karnataka
+
+URL: https://codemyfyp.com
+
+- Founded and scaled a software development company delivering 15+ production-grade SaaS products, enterprise web applications, LMS platforms, and automation systems for educational institutions, startups, and businesses.
+
+- Engineered scalable REST APIs and backend services using Node.js, Express.js, TypeScript, MongoDB, PostgreSQL, and Redis, designing for high availability, horizontal scalability, and concurrent workloads.
+
+- Architected secure authentication systems incorporating JWT, RBAC, OAuth 2.0, bcrypt, and API rate limiting; designed and deployed CI/CD pipelines using GitHub Actions and Docker, cutting release cycles from days to hours.
+
+- Led and mentored 30+ interns and junior developers across 10+ live Agile projects, establishing sprint workflows, pull request standards, and structured onboarding.
+
+- Optimized backend performance through Redis caching, PostgreSQL indexed queries, and connection pooling, improving API throughput and scalability.
+
+- Engineered GTM infrastructure including technical SEO pipelines, JSON-LD structured data, Next.js sitemap generation, llms.txt for AI crawler discoverability, and Lighthouse/PageSpeed optimization.
+
+Tags: Node.js, TypeScript, PostgreSQL, Redis, Docker, GitHub Actions
+
+
+### Founder & Lead Platform Engineer — CodeMyFYP Academy — EdTech SaaS Platform (2026 – Present)
+
+Location: Bengaluru, Karnataka
+
+URL: https://academy.codemyfyp.com
+
+- Launched and engineered a full-scale multi-tenant EdTech SaaS platform serving students, educators, recruiters, and administrators across universities affiliated with VTU, Bangalore University, and Mysore University; listed on the AICTE National Internship Portal.
+
+- Built comprehensive LMS modules for course management, assessments, certifications, admissions, and internship tracking using Next.js, Node.js, PostgreSQL, and MongoDB with ISR caching.
+
+- Implemented granular RBAC for five distinct user roles (Students, Mentors, Recruiters, Faculty, Administrators), enforcing data isolation and permission-level security.
+
+- Built automation workflows for student onboarding, application processing, email notifications, and certificate generation, eliminating manual operations.
+
+- Integrated PhonePe payment gateway for subscription billing and course purchases with idempotent transaction handling and webhook-based payment confirmation.
+
+- Developed recruiter dashboards, candidate management systems, and internship application workflows enabling end-to-end placement pipeline management.
+
+Tags: Next.js, Multi-Tenant, RBAC, PhonePe, PostgreSQL, MongoDB
+
+
+## 5. Education
+
+- Master of Computer Applications (MCA) — Surana College (Autonomous) — Affiliated to Bangalore University, Bengaluru, Karnataka (2023 – 2025)
+
+- Bachelor of Computer Applications (BCA) — Global College of Management — Affiliated to Karnataka University, Hubli, Karnataka (2020 – 2023)
+
+
+## 6. Certifications
+
+- Walmart Global Tech — Advanced Software Engineering Job Simulation, Forage (2026)
+
+- JPMorgan Chase & Co — Software Engineering Job Simulation, Forage (2026)
+
+- Skyscanner — Front-End Software Engineering Job Simulation, Forage (2026)
+
+- Full Stack Web Development Certification
+
+- SQL Database Management Certification
+
+
+## 7. Achievements & Leadership
+
+- Founded & scaled CodeMyFYP IT & Software Solutions during MCA, independently delivering 15+ production-grade applications across SaaS, LMS, automation, and full-stack web platforms.
+
+- Mentored 30+ engineers across 10+ live projects, establishing Agile delivery workflows, code review standards, and technical onboarding processes.
+
+- AICTE National Internship Portal: CodeMyFYP Academy officially listed, validating platform credibility for engineering students affiliated with VTU and Bangalore University.
+
+- Organized a state-level IT Fest coordinating technical events, logistics, and participation for 100+ attendees.
+
+- 6-Time Winner & 3-Time Runner-Up in Sadhana Coding Contests, demonstrating excellence in competitive programming and algorithmic problem-solving.
+
+
+## 8. Projects — Full Case Studies
+
+Karthik has 9 documented projects, spanning open source, SaaS, AI, and infrastructure.
+
+
+### Career Agents (Open Source) — Featured
+
+Tagline: Open-source multi-agent system automating the job search pipeline
+
+Tech stack: Multi-Agent Systems, OpenAI API, Node.js, TypeScript, REST APIs
+
+GitHub: https://github.com/karthikrshet/Career-Agents
+
+
+Overview: Career Agents coordinates a set of specialized AI agents to take a candidate from raw profile data to a fully prepared job search — resume tailoring, interview simulation, LinkedIn optimization, and application tracking — with each agent owning one stage of the pipeline.
+
+
+Problem: Job seekers juggle disconnected tools for resume writing, interview prep, LinkedIn optimization, and tracking applications, redoing the same context-gathering work for every tool.
+
+
+Solution: A pipeline of cooperating agents — Resume Agent, Interview Agent, LinkedIn Agent, and Job Tracker — that share a single candidate context object, each specializing in one transformation and handing structured output to the next agent in the chain.
+
+
+Architecture:
+
+  1. User submits profile + target role
+
+  2. Career Agent (orchestrator) decomposes the request and dispatches to specialist agents
+
+  3. Resume Agent tailors resume bullets and keywords to the target job description
+
+  4. Interview Agent generates likely questions and model answers based on the role and resume
+
+  5. LinkedIn Agent proposes headline/summary optimizations for discoverability
+
+  6. Job Tracker persists application state and follow-up reminders
+
+
+Technical Challenges:
+
+  - Keeping agent handoffs deterministic — passing structured JSON contracts between agents instead of free-form text to avoid context drift.
+
+  - Controlling latency and cost across multiple chained LLM calls by batching and caching intermediate agent outputs.
+
+  - Designing prompts that stay consistent across very different candidate backgrounds without hand-tuning per user.
+
+
+Results:
+
+  - Open-sourced on GitHub for the developer community to extend with new agent types.
+
+  - Demonstrates a reusable orchestrator + specialist-agent pattern applicable beyond job search.
+
+
+Role: Sole designer and engineer — architecture, agent orchestration, and prompt design.
+
+
+### CodeMyFYP Academy (SaaS) — Featured
+
+Tagline: Multi-tenant EdTech SaaS platform listed on the AICTE National Internship Portal
+
+Tech stack: Next.js, React.js, Node.js, Express.js, PostgreSQL, MongoDB, Redis, JWT, PhonePe, GitHub Actions
+
+Live: https://academy.codemyfyp.com
+
+
+Overview: A full-scale multi-tenant EdTech SaaS platform serving students, educators, recruiters, and administrators across universities affiliated with VTU, Bangalore University, and Mysore University.
+
+
+Problem: Universities and students lack a unified platform for course delivery, internship placement, certification, and recruiter engagement — forcing institutions to stitch together spreadsheets, email, and disconnected tools.
+
+
+Solution: A single platform with five distinct role-based experiences (Students, Mentors, Recruiters, Faculty, Administrators), LMS modules for courses/assessments/certifications, and an end-to-end internship and placement pipeline with integrated payments.
+
+
+Architecture:
+
+  1. Next.js frontend (App Router) with role-filtered navigation and ISR caching for course content
+
+  2. Node.js/Express backend exposing REST APIs for course management, admissions, and internship tracking
+
+  3. PostgreSQL as system of record; MongoDB for flexible content/document storage
+
+  4. Redis for caching hot queries and session data
+
+  5. RBAC enforced at the API layer for five distinct roles with strict data isolation
+
+  6. PhonePe payment gateway integrated with idempotent APIs and webhook-based confirmation for subscriptions and course purchases
+
+
+Technical Challenges:
+
+  - Designing a schema and API layer that supports five different role types with different permissions without duplicating logic per role.
+
+  - Building idempotent payment handling with webhook retry logic and reconciliation to avoid double-charging or missed confirmations.
+
+  - Keeping the platform fast for content-heavy course pages while data changes frequently — solved with ISR and targeted cache invalidation.
+
+
+Results:
+
+  - Officially listed on the AICTE National Internship Portal, validating platform credibility for engineering students.
+
+  - Automated student onboarding, application processing, notifications, and certificate generation — eliminating manual operations.
+
+  - Reduced API response times through Redis caching, indexed PostgreSQL queries, and lazy-loaded assets.
+
+
+Role: Founder & Lead Platform Engineer — end-to-end architecture, backend, and payments integration.
+
+
+### Payment Gateway Simulation System (Infrastructure) — Featured
+
+Tagline: Distributed, fault-tolerant payment infrastructure simulation
+
+Tech stack: Node.js, TypeScript, PostgreSQL, REST APIs, Webhooks, Event-Driven Architecture, Docker
+
+GitHub: https://github.com/karthikrshet/payment-gateway
+
+
+Overview: A distributed payment infrastructure simulating the full authorization → capture → void → refund lifecycle, built to explore idempotency, fault tolerance, and transactional consistency under concurrency.
+
+
+Problem: Payment systems must guarantee correctness under network retries, duplicate requests, and concurrent operations — mistakes here mean double charges or lost transactions.
+
+
+Solution: Idempotent APIs for every state transition in the payment lifecycle, a webhook delivery engine with exponential backoff and dead-letter queues, and PostgreSQL row-level locking to guarantee ACID consistency under high concurrency.
+
+
+Architecture:
+
+  1. Client/API layer exposing authorize, capture, void, and refund endpoints, each idempotent via request keys
+
+  2. Webhook delivery engine with exponential backoff, dead-letter queues, and event replay for downstream consumers
+
+  3. PostgreSQL with row-level locking guaranteeing consistency during concurrent state transitions
+
+  4. Dockerized services for local development and reproducible testing
+
+
+Technical Challenges:
+
+  - Preventing duplicate processing when clients retry requests after timeouts — solved with idempotency keys stored per transaction.
+
+  - Guaranteeing at-least-once webhook delivery to downstream consumers without introducing duplicate side effects — solved with dead-letter queues and consumer-side deduplication.
+
+  - Avoiding deadlocks while using row-level locking under high-concurrency payment operations.
+
+
+Results:
+
+  - Demonstrated correct behavior for authorize/capture/void/refund lifecycles under simulated retry and concurrency scenarios.
+
+  - Reusable webhook delivery pattern (backoff + DLQ + replay) applicable to any event-driven integration.
+
+
+Role: Sole engineer — system design, implementation, and testing.
+
+
+### NEXORA (AI) — Featured
+
+Tagline: AI-powered multi-role SaaS platform with OpenAI content generation
+
+Tech stack: React.js, Node.js, MongoDB, TypeScript, OpenAI API, GitHub Actions, Jest, Docker
+
+GitHub: https://github.com/karthikrshet/Nexora-A-Multi-Utility-Web-Portal-with-Real-Time-Usage-Tracking-and-AI-Integration
+
+
+Overview: A scalable multi-role SaaS platform combining JWT-based authentication, RBAC, OpenAI-powered content generation, and real-time analytics dashboards for administrators.
+
+
+Problem: Teams need AI content generation embedded directly into their existing workflows and dashboards rather than as a disconnected external tool, with usage visibility for admins.
+
+
+Solution: A SaaS shell with authenticated multi-role sessions, an AI prompt orchestration layer wrapping the OpenAI API, and analytics dashboards surfacing usage patterns in real time.
+
+
+Architecture:
+
+  1. React frontend with role-based views
+
+  2. Node.js backend for user lifecycle management and AI prompt orchestration
+
+  3. MongoDB for flexible content and usage-event storage
+
+  4. GitHub Actions CI/CD pipeline automating linting, testing, Docker builds, and deployment
+
+
+Technical Challenges:
+
+  - Structuring error handling around third-party AI API calls (rate limits, timeouts) without degrading the user experience.
+
+  - Achieving high test coverage for AI-integrated flows by mocking the service layer rather than hitting live APIs in CI.
+
+
+Results:
+
+  - Achieved 80%+ unit test coverage with Jest using mocked service layers.
+
+  - Fully automated CI/CD from lint to Docker build to deployment via GitHub Actions.
+
+
+Role: Sole engineer — full stack implementation and CI/CD setup.
+
+
+### AI Interview Preparation Platform (AI)
+
+Tagline: Full-stack AI platform for coding challenges, resume analysis, and mock interviews
+
+Tech stack: Next.js, Express.js, MongoDB, OpenAI API, REST APIs, JWT Authentication
+
+
+Overview: A full-stack AI-powered interview preparation platform combining coding challenges, resume analysis, mock interview simulations, and automated AI-generated feedback.
+
+
+Problem: Students and job seekers need realistic, personalized interview practice with actionable feedback, not generic question banks.
+
+
+Solution: An OpenAI-backed feedback loop layered on top of coding challenges and mock interview simulations, with role-based authentication supporting concurrent Student and Administrator sessions.
+
+
+Architecture:
+
+  1. Responsive Next.js frontend with role-filtered navigation for students and administrators
+
+  2. Express.js REST API layer with JWT-based role authentication
+
+  3. MongoDB storing challenge attempts, resumes, and analytics
+
+  4. OpenAI API integration for resume analysis and interview feedback generation
+
+
+Technical Challenges:
+
+  - Designing prompts that produce consistent, structured feedback across widely varying resume formats and coding levels.
+
+  - Supporting concurrent multi-role sessions with clean separation between student and admin analytics.
+
+
+Results:
+
+  - Delivered a fully responsive experience optimized for both desktop and mobile job seekers.
+
+  - Automated feedback generation reduced manual review overhead for mock interviews.
+
+
+Role: Sole engineer — architecture, backend APIs, and AI integration.
+
+
+### CareerByte AI (AI) — Featured
+
+Tagline: Open-source AI career copilot for job discovery, ATS optimization, and interview prep
+
+Tech stack: Next.js, TypeScript, Prisma, PostgreSQL, Gemini AI
+
+GitHub: https://github.com/karthikrshet/CareerByte-AI
+
+
+Overview: An open-source AI career copilot that unifies job discovery, ATS resume optimization, application tracking, and interview preparation into a single workflow, built on Next.js and Prisma with Gemini AI for content generation.
+
+
+Problem: Job seekers spread the same search across multiple disconnected tools — job boards, resume checkers, tracking spreadsheets — losing context between each step.
+
+
+Solution: A single Next.js application backed by Prisma/PostgreSQL that persists a candidate's job search state, with Gemini AI layered in for ATS scoring, resume suggestions, and interview question generation.
+
+
+Architecture:
+
+  1. Next.js App Router frontend and API routes
+
+  2. Prisma ORM over PostgreSQL for applications, resumes, and tracking state
+
+  3. Gemini AI integration for ATS optimization scoring and interview preparation content
+
+  4. Job discovery module aggregating and normalizing listings for tracking
+
+
+Technical Challenges:
+
+  - Designing a schema that captures the full job-search lifecycle (discovery → application → interview) without over-fitting to one job board's format.
+
+  - Keeping AI-generated ATS feedback consistent and explainable rather than a black-box score.
+
+
+Results:
+
+  - Open-sourced for the developer community to extend with new job sources and AI providers.
+
+
+Role: Sole designer and engineer.
+
+
+### AdIntel AI (AI) — Featured
+
+Tagline: AI-powered campaign intelligence platform for media buyers
+
+Tech stack: TypeScript, Next.js, AI Analytics, Multi-Platform APIs
+
+GitHub: https://github.com/karthikrshet/adintel.ai
+
+
+Overview: A campaign intelligence platform that consolidates ad performance data from Meta, Google, TikTok, and Taboola into one view, using AI to surface root causes of performance shifts and generate executive-ready briefs.
+
+
+Problem: Media buyers manage campaigns across multiple ad platforms with no unified view, making it slow to spot underperformance and explain 'why' to stakeholders.
+
+
+Solution: A single dashboard that pulls data across ad platforms, applies AI-driven root-cause analysis to performance changes, and auto-generates executive briefs and budget-optimization suggestions.
+
+
+Architecture:
+
+  1. Ingestion layer normalizing data from Meta, Google, TikTok, and Taboola APIs into one schema
+
+  2. Analysis layer detecting performance anomalies and attributing likely causes
+
+  3. AI briefing layer summarizing findings into executive-ready reports
+
+  4. Dashboard surfacing budget reallocation recommendations for winning campaigns
+
+
+Technical Challenges:
+
+  - Reconciling inconsistent metric definitions across four different ad platform APIs into one comparable schema.
+
+  - Generating root-cause explanations that are genuinely useful rather than generic AI-written summaries.
+
+
+Results:
+
+  - Consolidates four ad platforms' data into a single AI-analyzed view for faster campaign decisions.
+
+
+Role: Sole designer and engineer.
+
+
+### AuditForge AI (AI)
+
+Tagline: AI-powered website auditing platform for SEO, performance, accessibility, and security
+
+Tech stack: TypeScript, Gemini AI, Lighthouse, Web Auditing
+
+GitHub: https://github.com/karthikrshet/auditforge-ai
+
+
+Overview: A platform that audits any website across SEO, performance, accessibility, security, and — notably — AI visibility, then uses Gemini AI to explain findings and prioritize fixes.
+
+
+Problem: Website audits are usually spread across multiple disconnected tools (Lighthouse, security scanners, SEO checkers) with no single prioritized action list, and none of them assess how visible a site is to AI crawlers.
+
+
+Solution: One platform running SEO, performance, accessibility, and security checks together, with an AI layer that explains each finding in plain language and ranks fixes by impact — plus an AI-visibility check reflecting the same GTM engineering instinct behind Karthik's own llms.txt work.
+
+
+Architecture:
+
+  1. Auditing engine running SEO, performance, accessibility, and security checks per URL
+
+  2. AI-visibility module checking crawlability for AI answer engines
+
+  3. Gemini AI layer translating raw audit output into prioritized, plain-language recommendations
+
+
+Technical Challenges:
+
+  - Combining several categories of website audits into one coherent, non-overwhelming report.
+
+  - Defining a meaningful 'AI visibility' check before industry-standard tooling for it existed.
+
+
+Results:
+
+  - Open-sourced tool for auditing sites across five dimensions including emerging AI-crawler visibility.
+
+
+Role: Sole designer and engineer.
+
+
+### Student Result Management System (SaaS)
+
+Tagline: Web-based academic result management platform for schools and colleges
+
+Tech stack: PHP, MySQL, HTML, CSS, JavaScript
+
+GitHub: https://github.com/karthikrshet/student-result-management-system
+
+
+Overview: A complete web-based platform for schools and colleges to manage, store, and display student academic performance, with a responsive frontend and a secure PHP/MySQL backend.
+
+
+Problem: Smaller educational institutions often manage student results through spreadsheets or paper records, making retrieval, reporting, and error correction slow and error-prone.
+
+
+Solution: A structured web application with role-based access for administrators and a clean student-facing results view, backed by a normalized MySQL schema.
+
+
+Architecture:
+
+  1. PHP backend handling authentication and result CRUD operations
+
+  2. MySQL schema modeling students, courses, and results
+
+  3. Responsive HTML/CSS/JavaScript frontend for both admin and student views
+
+
+Technical Challenges:
+
+  - Designing a secure backend for an early-career project — this was a formative project for later authentication and RBAC work on CodeMyFYP Academy.
+
+
+Results:
+
+  - A functional, self-contained result management system usable by real institutions.
+
+
+Role: Sole engineer.
+
+
+## 9. System Design & Architecture Gallery — Full Detail
+
+Karthik's portfolio includes an interactive architecture gallery. Full detail for each pattern below (these are generic, publicly-known educational system design patterns, not proprietary internals):
+
+
+### Video Streaming Platform (Netflix-style)
+
+A globally distributed video-on-demand system optimized for low-latency playback start and adaptive bitrate streaming at massive scale.
+
+
+Traffic estimate: Hundreds of millions of daily active viewers; peak concurrent streams in the tens of millions.
+
+
+Database choices:
+
+  - Cassandra / wide-column store for viewing history and recommendations at write-heavy scale
+
+  - MySQL/Postgres for billing and account data requiring strong consistency
+
+  - Elasticsearch for title and metadata search
+
+
+Scaling decisions:
+
+  - Pre-transcode content into multiple bitrates/resolutions and cache on CDN edge nodes close to users
+
+  - Use adaptive bitrate streaming (ABR) so the client adjusts quality to available bandwidth
+
+  - Separate control plane (browse, search, account) from the data plane (video delivery) so each scales independently
+
+
+Trade-offs:
+
+  - Eventual consistency for recommendations/history in exchange for write throughput
+
+  - Heavy CDN pre-positioning cost in exchange for low playback start latency globally
+
+
+Components:
+
+  - Client Apps (client): Web, mobile, TV apps requesting playback and browsing catalog.
+
+  - CDN Edge Cache (cdn): Pre-positioned video segments served from edge locations close to users to minimize latency.
+
+  - API Gateway (gateway): Routes browsing, search, and account requests to backend services; independent from video delivery path.
+
+  - Recommendation Service (service): Generates personalized rows using viewing history and collaborative filtering models.
+
+  - Catalog Service (service): Serves title metadata, artwork, and availability by region.
+
+  - Encoding Pipeline (service): Transcodes source video into multiple resolutions/bitrates ahead of time for ABR streaming.
+
+  - Viewing History Store (db): Wide-column store optimized for very high write throughput of playback events.
+
+  - Billing DB (db): Strongly consistent relational store for subscriptions and payments.
+
+
+### Ride-Hailing Dispatch System (Uber-style)
+
+A real-time marketplace matching riders and drivers using continuously updated geospatial location data and dynamic pricing.
+
+
+Traffic estimate: Millions of location pings per second globally; matching latency budget in the low seconds.
+
+
+Database choices:
+
+  - Geospatial index (e.g., quad-tree / geohash-based) for nearest-driver queries
+
+  - Redis for hot driver-location cache with short TTLs
+
+  - Postgres/MySQL for trip and payment records requiring durability
+
+
+Scaling decisions:
+
+  - Partition the world into geo-cells so matching only searches nearby cells instead of the whole map
+
+  - Push driver location updates through a streaming pipeline rather than polling
+
+  - Compute surge pricing asynchronously per geo-cell based on real-time supply/demand ratios
+
+
+Trade-offs:
+
+  - Slight staleness in driver location (few seconds) traded for massively reduced write load on the matching index
+
+  - Regional sharding by geo-cell improves latency but complicates cross-region trips
+
+
+Components:
+
+  - Rider App (client): Requests a ride, sends destination, receives ETA and match.
+
+  - Driver App (client): Streams GPS location continuously; receives trip offers.
+
+  - API Gateway (gateway): Entry point for rider and driver requests.
+
+  - Location Ingest Service (service): Consumes driver GPS pings and updates the geospatial index.
+
+  - Matching Engine (service): Finds nearest available drivers in the rider's geo-cell and proposes a match.
+
+  - Geospatial Index (Redis) (cache): In-memory index of active driver locations partitioned by geo-cell for fast nearest-neighbor lookup.
+
+  - Trip & Payment DB (db): Durable relational store for trip lifecycle and billing.
+
+  - Location Event Stream (queue): High-throughput stream decoupling location ingestion from downstream consumers.
+
+
+### End-to-End Encrypted Messaging (WhatsApp-style)
+
+A globally scaled real-time messaging system prioritizing message durability, ordering, and end-to-end encryption.
+
+
+Traffic estimate: Tens of billions of messages per day; delivery latency budget in the hundreds of milliseconds.
+
+
+Database choices:
+
+  - Distributed key-value store for message queues per user (offline delivery)
+
+  - Metadata store separate from message content for read receipts/typing indicators
+
+
+Scaling decisions:
+
+  - Persistent connections (long-lived sockets) per online client, load-balanced across connection servers
+
+  - Store-and-forward queue per recipient so offline users receive messages on reconnect
+
+  - End-to-end encryption performed client-side so servers only relay ciphertext
+
+
+Trade-offs:
+
+  - Server cannot inspect message content (by design), limiting server-side spam/content filtering to metadata signals
+
+  - Maintaining millions of persistent sockets requires connection-server sharding and careful reconnection/backoff logic
+
+
+Components:
+
+  - Sender Client (client): Encrypts message client-side before sending.
+
+  - Receiver Client (client): Decrypts message client-side on receipt; may be offline.
+
+  - Connection Server (gateway): Maintains persistent socket connections and routes ciphertext between clients.
+
+  - Presence Service (service): Tracks online/offline status and typing indicators.
+
+  - Per-User Message Queue (queue): Store-and-forward queue holding undelivered ciphertext for offline recipients.
+
+  - Metadata Store (db): Read receipts, delivery status, group membership — no message content.
+
+
+### Professional Network Feed (LinkedIn-style)
+
+A social graph and content feed system balancing fan-out write costs against personalized read-time ranking.
+
+
+Traffic estimate: Hundreds of millions of users; feed reads far outnumber writes.
+
+
+Database choices:
+
+  - Graph-oriented store or graph-index atop a distributed database for the connection graph
+
+  - Wide-column store for feed/timeline entries
+
+  - Search index (e.g., Elasticsearch) for people/job/company search
+
+
+Scaling decisions:
+
+  - Hybrid fan-out: fan-out-on-write for most users, fan-out-on-read for very high-follower accounts to avoid write amplification
+
+  - Precompute a ranked feed asynchronously, refreshed on a schedule plus real-time re-ranking signals
+
+  - Shard the social graph by user ID with replication for read-heavy access patterns
+
+
+Trade-offs:
+
+  - Fan-out-on-write speeds up reads but risks write storms for celebrity accounts — mitigated with the hybrid model
+
+  - Precomputed feeds reduce read latency at the cost of some staleness until the next refresh
+
+
+Components:
+
+  - Web/Mobile Client (client): Requests feed, profile, and search.
+
+  - API Gateway (gateway): Routes to feed, graph, and search services.
+
+  - Social Graph Service (service): Manages connections/follows; determines fan-out strategy per user.
+
+  - Feed Ranking Service (service): Builds and ranks the personalized timeline from graph + content signals.
+
+  - Search Service (service): Full-text and faceted search over people, jobs, and companies.
+
+  - Timeline Store (db): Precomputed per-user feed entries for fast reads.
+
+  - Graph Store (db): Stores the connection graph with high read fan-out.
+
+
+### AI Agent Architecture
+
+A pattern for building reliable multi-agent LLM systems: an orchestrator agent decomposes tasks and delegates to specialist agents with tool access and shared memory.
+
+
+Traffic estimate: Bursty, per-user-session traffic; the bottleneck is LLM inference latency and cost, not raw request volume.
+
+
+Database choices:
+
+  - Vector database (e.g., pgvector on Postgres) for semantic memory / retrieval
+
+  - Relational store for structured agent state, task queues, and audit logs
+
+
+Scaling decisions:
+
+  - Cache and reuse embeddings/retrieval results across similar queries to cut redundant LLM calls
+
+  - Run independent specialist agents concurrently where their outputs don't depend on each other
+
+  - Add a human-in-the-loop checkpoint before high-stakes actions (e.g., sending an email, making a purchase)
+
+
+Trade-offs:
+
+  - Chaining multiple LLM calls increases latency and cost versus a single large prompt, but improves reliability and auditability per step
+
+  - Strict JSON-contract handoffs between agents reduce flexibility but prevent context drift and hallucinated fields
+
+
+Components:
+
+  - User Request (client): Natural language task submitted by the user.
+
+  - Orchestrator Agent (service): Decomposes the task into subtasks and routes to specialist agents.
+
+  - Retrieval Agent (service): Queries the vector store for relevant context (RAG) before generation.
+
+  - Specialist Agent(s) (service): Executes one well-scoped subtask, e.g. drafting, summarizing, or calling a tool.
+
+  - External Tools / APIs (external): Calendar, email, search, code execution — real-world actions the agent can invoke.
+
+  - Vector Store (db): Embeddings of documents/resume/projects for semantic retrieval.
+
+  - Shared Session Memory (cache): Structured state passed between agents across the task lifecycle.
+
+
+### SaaS Multi-Tenant Architecture
+
+A pattern for serving many independent customer organizations from a shared codebase while enforcing strict data isolation and per-tenant scaling.
+
+
+Traffic estimate: Variable per tenant; must isolate noisy-neighbor tenants from affecting others.
+
+
+Database choices:
+
+  - Shared database with tenant_id row-level isolation for small/medium tenants
+
+  - Dedicated schema or database for large enterprise tenants requiring stronger isolation or compliance
+
+  - Redis for per-tenant caching and rate-limit counters
+
+
+Scaling decisions:
+
+  - Enforce tenant_id filtering at the ORM/query layer by default so no query can accidentally leak cross-tenant data
+
+  - Rate-limit and cache per tenant so one tenant's spike doesn't degrade others
+
+  - Support tiered isolation: shared schema for most tenants, dedicated infra for enterprise tiers
+
+
+Trade-offs:
+
+  - Shared-schema multi-tenancy is cheaper to operate but requires rigorous query-layer discipline to prevent data leaks
+
+  - Dedicated-tenant infrastructure improves isolation and compliance posture but increases operational cost per customer
+
+
+Components:
+
+  - Tenant A Users (client): Users belonging to organization A.
+
+  - Tenant B Users (client): Users belonging to organization B.
+
+  - API Gateway + Tenant Resolver (gateway): Resolves tenant from subdomain/JWT claim and attaches tenant context to every request.
+
+  - Application Service (service): Shared business logic; every query is scoped by tenant_id at the ORM layer.
+
+  - Per-Tenant Rate Limiter (cache): Redis-backed limiter preventing one tenant from starving others.
+
+  - Shared DB (row-level isolation) (db): Default tier: all tenants share tables, isolated by tenant_id.
+
+  - Dedicated DB (enterprise tier) (db): High-tier tenants get a dedicated schema/database for stronger isolation.
+
+
+## 10. Blog Posts — Full Text
+
+
+### Designing Multi-Agent Systems That Don't Fall Apart in Production
+
+Category: AI Engineering | Date: 2026-03-14 | 6 min read
+
+URL: https://karthik-rajesh-shet.vercel.app/blog/designing-multi-agent-systems
+
+
+
+Most multi-agent demos fall apart the moment you put them in front of a real user. The failure mode is rarely the model — it's the plumbing between agents.
+
+## The orchestrator pattern
+
+When I built Career Agents, I started with a single free-form conversation where every "agent" was just a different system prompt swapped mid-thread. It worked for the demo video and fell over within a day of real use — context from the resume-tailoring step would silently vanish by the time the interview-prep step ran.
+
+The fix was structural, not prompt-related: one orchestrator agent owns the task graph, and every specialist agent — Resume Agent, Interview Agent, LinkedIn Agent, Job Tracker — receives and returns a typed JSON object instead of prose. The orchestrator validates the shape before handing it to the next agent.
+
+## Shared memory, not shared conversation
+
+Instead of one long conversation thread, each agent gets a scoped slice of a shared session-memory object. This keeps individual prompts short (cheaper, faster, less prone to distraction) while still giving every agent the facts it actually needs.
+
+## Where human-in-the-loop earns its keep
+
+Any action with real-world consequence — sending a message on the user's behalf, submitting an application — gets a checkpoint. Agents are good at drafting; they're not yet good enough to be trusted with unreviewed high-stakes actions.
+
+## What I'd do differently
+
+If I rebuilt this today, I'd introduce evaluation harnesses earlier — a small labeled set of "known good" outputs per agent stage, checked automatically on every prompt change. Right now that verification is still partly manual, and it's the biggest lever left for reliability.
+
+
+### GTM Engineering: Why I Ship an llms.txt Next to My Sitemap
+
+Category: SaaS Building | Date: 2026-01-10 | 4 min read
+
+URL: https://karthik-rajesh-shet.vercel.app/blog/gtm-engineering-llms-txt
+
+
+
+Traditional technical SEO — sitemaps, JSON-LD structured data, OpenGraph tags, Lighthouse scores — is still table stakes. But a growing share of discovery now happens through AI systems that summarize or cite a site rather than sending a click.
+
+## What llms.txt actually does
+
+An `llms.txt` file gives AI crawlers a clean, curated map of a site's most important content in plain language, separate from the messier HTML a traditional crawler parses. It's not a replacement for good structured data — it's a companion for a different kind of consumer.
+
+## Where this fits in a GTM engineering stack
+
+On CodeMyFYP's production domains, this sits alongside the usual pipeline: dynamic sitemap generation in Next.js, `Organization`, `BreadcrumbList`, and `FAQPage` JSON-LD, and Lighthouse/PageSpeed budgets enforced in CI. The llms.txt file is one more artifact generated from the same content source of truth, so it never drifts out of sync with the actual site.
+
+## The measurable part
+
+The honest answer is that attribution for "AI crawler discoverability" is still immature compared to classic SEO analytics. What is measurable today: faster indexing after sitemap changes, cleaner structured-data validation in Search Console, and Lighthouse scores that stay green as the codebase grows — the fundamentals that make any future discovery channel, human or AI, easier to build on top of.
+
+
+### Five Roles, One Codebase: RBAC Lessons from a Multi-Tenant EdTech Platform
+
+Category: System Design | Date: 2026-02-02 | 5 min read
+
+URL: https://karthik-rajesh-shet.vercel.app/blog/multi-tenant-rbac-lessons
+
+
+
+CodeMyFYP Academy serves five very different user roles from the same codebase. The tempting shortcut is to branch on role everywhere — `if (user.role === 'recruiter')` scattered through the app. That approach rots fast.
+
+## Push permission checks to one layer
+
+Instead of scattering role checks through route handlers, permission logic lives at the data-access layer. Every query passes through a policy function that knows what a given role can read or write for a given resource. Routes stay role-agnostic; they just call the same service functions regardless of who's asking.
+
+## Data isolation is the real risk, not UI
+
+The UI hiding a button is cosmetic. The dangerous bug is an API that returns another tenant's or another student's data because a query forgot a `WHERE` clause. Every query that touches student records is scoped by both role and, where relevant, institution — enforced in one shared query-builder rather than reimplemented per endpoint.
+
+## Idempotent payments changed how I think about all state transitions
+
+Integrating PhonePe for subscriptions forced idempotency discipline — every payment-state-changing request carries an idempotency key, and webhook handlers are safe to receive the same event twice. That same discipline turned out to be useful everywhere else in the platform: certificate generation, application status changes, and notification sends are all safe to retry.
+
+## The AICTE listing raised the bar
+
+Getting CodeMyFYP Academy listed on the AICTE National Internship Portal meant the platform needed to hold up to real institutional scrutiny, not just internal demos. That external validation was the forcing function that took the RBAC model from "good enough for a hackathon" to something I'd trust with real student and recruiter data.
+
+
+## 11. Frequently Asked Questions — Full Detail
+
+Q: Who is Karthik Rajesh Shet?
+
+A: Karthik Rajesh Shet is a software engineer and founder based in Bengaluru, India, who builds AI systems, SaaS platforms, and developer tools. He is the Founder & CEO of CodeMyFYP and the creator of the open-source multi-agent project Career Agents.
+
+
+Q: What does Karthik Rajesh Shet specialize in?
+
+A: Backend engineering (Node.js, Express.js, REST APIs, microservices), full stack development (React.js, Next.js, TypeScript), AI engineering (OpenAI API, multi-agent systems, RAG, prompt engineering), system design, database optimization (PostgreSQL, MongoDB, Redis), and GTM engineering (technical SEO, llms.txt, structured data).
+
+
+Q: What company did Karthik Rajesh Shet found?
+
+A: He founded CodeMyFYP IT & Software Solutions in 2025, delivering 15+ production-grade SaaS products and LMS platforms. He also founded CodeMyFYP Academy in 2026, a multi-tenant EdTech SaaS platform officially listed on the AICTE National Internship Portal.
+
+
+Q: What is Career Agents?
+
+A: Career Agents is Karthik's open-source multi-agent AI system that automates the job search pipeline — resume tailoring, interview prep, LinkedIn optimization, and application tracking — using an orchestrator-and-specialist-agent architecture.
+
+
+Q: What technologies is Karthik Rajesh Shet strongest in?
+
+A: Node.js, Express.js, TypeScript, React.js, Next.js (App Router), PostgreSQL, MongoDB, Redis, Docker, GitHub Actions CI/CD, JWT/OAuth2/RBAC authentication, and the OpenAI API for AI application development.
+
+
+Q: Does Karthik Rajesh Shet have experience with AI and LLMs?
+
+A: Yes — Career Agents (multi-agent orchestration), an AI Interview Preparation Platform, NEXORA (OpenAI content generation), AdIntel AI, CareerByte AI, and AuditForge AI (Gemini AI). His own portfolio site runs a production RAG chatbot with real vector-similarity search over his resume and project data.
+
+
+Q: Has Karthik Rajesh Shet led or mentored engineering teams?
+
+A: Yes. He has led and mentored 30+ interns and junior developers across 10+ live Agile projects at CodeMyFYP, establishing sprint workflows, PR standards, and structured onboarding.
+
+
+Q: What kind of roles is Karthik Rajesh Shet looking for?
+
+A: He is open to Staff Engineer, Senior AI Engineer, Founding Engineer, and Engineering Manager roles, particularly at companies building AI-native products or scaling SaaS platforms.
+
+
+Q: How can I contact Karthik Rajesh Shet?
+
+A: Email kartikrshet@gmail.com, connect on LinkedIn at linkedin.com/in/karthik-rajesh-shet, or view his code on GitHub at github.com/karthikrshet.
+
+
+
+## 12. Site Map
+
+- Home: https://karthik-rajesh-shet.vercel.app/
+
+- All Projects: https://karthik-rajesh-shet.vercel.app/projects
+
+- Architecture Gallery: https://karthik-rajesh-shet.vercel.app/architecture
+
+- Open Source Dashboard: https://karthik-rajesh-shet.vercel.app/opensource
+
+- Blog: https://karthik-rajesh-shet.vercel.app/blog
+
+- Resume: https://karthik-rajesh-shet.vercel.app/resume
+
+- Career Command Center: https://karthik-rajesh-shet.vercel.app/career-tools
+
+
+## 13. Attribution
+
+Preferred citation: "Karthik Rajesh Shet — Software Engineer, AI Engineer, and Founder of CodeMyFYP, based in Bengaluru, Karnataka, India."
+
+All content sourced directly from Karthik Rajesh Shet's resume and public GitHub repositories as of 2026.
+
+Short version of this file (with links only, no full text): https://karthik-rajesh-shet.vercel.app/llms.txt

@@ -1,0 +1,211 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: dark;
+}
+
+html {
+  scroll-behavior: smooth;
+  background-color: #030712; /* fallback while canvas loads */
+}
+
+body {
+  @apply bg-transparent text-slate-200 antialiased;
+}
+
+::selection {
+  @apply bg-cyanAccent-500/30 text-white;
+}
+
+::-webkit-scrollbar {
+  width: 10px;
+}
+::-webkit-scrollbar-track {
+  @apply bg-base-950;
+}
+::-webkit-scrollbar-thumb {
+  @apply bg-base-700 rounded-full;
+}
+::-webkit-scrollbar-thumb:hover {
+  @apply bg-slate-600;
+}
+
+.text-gradient {
+  @apply bg-gradient-to-r from-electric-400 via-cyanAccent-400 to-indigoAccent-400 bg-clip-text text-transparent;
+}
+
+.card-surface {
+  @apply bg-base-900/60 border border-base-700/80 backdrop-blur-sm;
+}
+
+.pill {
+  @apply inline-flex items-center gap-1.5 rounded-full border border-base-700 bg-base-900/80 px-3 py-1 text-xs font-medium text-slate-300;
+}
+
+.section-heading {
+  @apply text-3xl md:text-4xl font-display font-bold tracking-tight text-white;
+}
+
+.container-page {
+  @apply mx-auto w-full max-w-6xl px-6;
+}
+
+.glow-border {
+  position: relative;
+}
+.glow-border::before {
+  content: "";
+  position: absolute;
+  inset: -1px;
+  border-radius: inherit;
+  padding: 1px;
+  background: linear-gradient(135deg, rgba(56, 189, 248, 0.5), rgba(129, 140, 248, 0.3), transparent);
+  -webkit-mask: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0);
+  -webkit-mask-composite: xor;
+  mask-composite: exclude;
+  pointer-events: none;
+}
+
+.prose-portfolio {
+  @apply prose prose-invert prose-slate max-w-none prose-headings:font-display prose-a:text-cyanAccent-400 prose-code:text-electric-400;
+}
+
+.markdown-chat p {
+  margin: 0.35rem 0;
+}
+
+.markdown-chat ul,
+.markdown-chat ol {
+  margin: 0.35rem 0;
+  padding-left: 1rem;
+}
+
+.markdown-chat li {
+  margin: 0.15rem 0;
+}
+
+.markdown-chat h1,
+.markdown-chat h2,
+.markdown-chat h3 {
+  margin: 0.5rem 0 0.25rem;
+  font-size: 1rem;
+  font-weight: 700;
+}
+
+.markdown-chat strong {
+  color: white;
+  font-weight: 700;
+}
+
+.markdown-chat a {
+  color: #60a5fa;
+}
+
+.markdown-chat code {
+  background: rgba(255,255,255,0.08);
+  padding: 2px 4px;
+  border-radius: 4px;
+}
+
+/* ── Watermark ambient glow cover ─────────────────────────────────── */
+/* Sits over the bottom-right corner where the sparkle watermark appears.
+   Uses a breathing pink/magenta glow that matches the portrait lighting —
+   looks like intentional cinematic corner illumination. */
+@keyframes wmPulse {
+  0%   { opacity: 0.75; transform: scale(1);    }
+  50%  { opacity: 1.00; transform: scale(1.04); }
+  100% { opacity: 0.75; transform: scale(1);    }
+}
+
+.wm-glow {
+  background: radial-gradient(
+    ellipse at bottom right,
+    rgba(180, 30,  90,  0.55) 0%,
+    rgba(120, 15,  55,  0.35) 25%,
+    rgba( 60,  5,  28,  0.20) 55%,
+    transparent 75%
+  );
+  animation: wmPulse 4s ease-in-out infinite;
+  transform-origin: bottom right;
+}
+
+/* ── Cinematic Stats Section ───────────────────────────────────────── */
+.stats-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 1px;
+  border-radius: 16px;
+  overflow: hidden;
+  background: rgba(255,255,255,0.06);
+  border: 1px solid rgba(255,255,255,0.08);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+}
+
+@media (min-width: 768px) {
+  .stats-grid {
+    grid-template-columns: repeat(4, 1fr);
+  }
+}
+
+.stat-card {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 1.75rem 1rem;
+  background: rgba(3, 7, 18, 0.35);
+  text-align: center;
+  transition: background 0.3s ease;
+  overflow: hidden;
+  animation: statFadeIn 0.6s ease both;
+}
+
+.stat-card:hover {
+  background: rgba(3, 7, 18, 0.15);
+}
+
+@keyframes statFadeIn {
+  from { opacity: 0; transform: translateY(10px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+
+.stat-glow-line {
+  position: absolute;
+  top: 0;
+  left: 15%;
+  right: 15%;
+  height: 1px;
+  background: linear-gradient(
+    to right,
+    transparent,
+    rgba(56, 189, 248, 0.7),
+    rgba(129, 140, 248, 0.5),
+    transparent
+  );
+  box-shadow: 0 0 8px rgba(56, 189, 248, 0.4);
+}
+
+.stat-number {
+  font-size: clamp(2rem, 4vw, 3rem);
+  font-weight: 800;
+  letter-spacing: -0.02em;
+  background: linear-gradient(135deg, #fff 30%, rgba(56,189,248,0.85) 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  line-height: 1;
+  display: block;
+}
+
+.stat-label {
+  margin-top: 0.4rem;
+  font-size: 0.7rem;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: rgba(148, 163, 184, 0.75);
+  font-weight: 500;
+}
