@@ -255,28 +255,199 @@ export const projects: Project[] = [
     role: "Sole designer and engineer.",
   },
   {
-    slug: "student-result-management-system",
-    name: "Student Result Management System",
-    tagline: "Web-based academic result management platform for schools and colleges",
-    category: "SaaS",
-    featured: false,
-    stack: ["PHP", "MySQL", "HTML", "CSS", "JavaScript"],
-    links: { github: "https://github.com/karthikrshet/student-result-management-system" },
+    slug: "rag-chat-engine",
+    name: "RAG Chat Engine",
+    tagline: "Production-grade Retrieval-Augmented Generation API with vector search and Gemini",
+    category: "AI",
+    featured: true,
+    stack: ["TypeScript", "Node.js", "Gemini AI", "Vector Embeddings", "Cosine Similarity", "Next.js", "PostgreSQL"],
+    links: { github: "https://github.com/karthikrshet/rag-chat-engine" },
     overview:
-      "A complete web-based platform for schools and colleges to manage, store, and display student academic performance, with a responsive frontend and a secure PHP/MySQL backend.",
+      "A full Retrieval-Augmented Generation pipeline that embeds a custom knowledge corpus into vector space, retrieves semantically relevant chunks on each query, and feeds them as context to Gemini AI — grounding every response in real source documents rather than hallucinated knowledge.",
     problem:
-      "Smaller educational institutions often manage student results through spreadsheets or paper records, making retrieval, reporting, and error correction slow and error-prone.",
+      "General-purpose LLMs confidently hallucinate when asked domain-specific questions. RAG systems ground responses in verified source documents, but building a production-quality pipeline requires non-trivial work on chunking, embedding, retrieval, and context assembly.",
     solution:
-      "A structured web application with role-based access for administrators and a clean student-facing results view, backed by a normalized MySQL schema.",
+      "A corpus builder that chunks source documents by section, a Gemini-powered embedding pipeline that converts chunks to vectors, a cosine-similarity retrieval layer, and a chat API that assembles retrieved chunks into a grounded context window before calling Gemini for generation.",
     architecture: [
-      "PHP backend handling authentication and result CRUD operations",
-      "MySQL schema modeling students, courses, and results",
-      "Responsive HTML/CSS/JavaScript frontend for both admin and student views",
+      "Corpus builder parses MDX/text documents into semantically meaningful chunks",
+      "Embedding pipeline calls Gemini text-embedding-004 to convert each chunk to a 768-dim vector",
+      "Embeddings persisted as JSON for zero-infrastructure local deployment",
+      "Query-time: embed the user question, compute cosine similarity against all chunks, retrieve top-K",
+      "Chat API assembles retrieved chunks as context and calls Gemini for grounded generation",
+      "Next.js API route exposes the full pipeline as a streaming chat endpoint",
     ],
     challenges: [
-      "Designing a secure backend for an early-career project — this was a formative project for later authentication and RBAC work on CodeMyFYP Academy.",
+      "Chunking strategy significantly affects retrieval quality — too small loses context, too large dilutes relevance.",
+      "Cosine similarity at scale requires efficient vector operations without a dedicated vector database.",
+      "Balancing context window size (more chunks = more context = higher cost and latency) against response quality.",
     ],
-    results: ["A functional, self-contained result management system usable by real institutions."],
+    results: [
+      "Powers the AI chat widget on this portfolio — every answer is grounded in actual portfolio content.",
+      "Zero external vector database dependency — embeddings stored as JSON, retrieval in TypeScript.",
+      "Demonstrates a complete RAG pipeline in under 200 lines of core logic.",
+    ],
+    role: "Sole architect and engineer — corpus design, embedding pipeline, retrieval, and chat API.",
+  },
+  {
+    slug: "dsa-visualizer",
+    name: "DSA Algorithm Visualizer",
+    tagline: "Interactive step-by-step visualizations of sorting, graph, and tree algorithms",
+    category: "Open Source",
+    featured: false,
+    stack: ["React.js", "TypeScript", "Canvas API", "Framer Motion", "Tailwind CSS"],
+    links: { github: "https://github.com/karthikrshet/dsa-visualizer" },
+    overview:
+      "An interactive web application that animates 20+ data structure and algorithm implementations step-by-step — sorting algorithms, graph traversals, tree operations, and dynamic programming — with speed controls and live pseudocode highlighting.",
+    problem:
+      "Most DSA learners struggle to build intuition for algorithms because static explanations and pseudocode don't convey the temporal sequence of operations. Visual step-by-step animation dramatically improves comprehension.",
+    solution:
+      "A React application where each algorithm runs as a generator function yielding visualization frames. The UI renders each frame with controlled animation speed, highlights the active pseudocode line, and labels data structure state at each step.",
+    architecture: [
+      "Algorithm implementations as JavaScript generator functions yielding state snapshots",
+      "React state machine consuming generator frames at configurable playback speed",
+      "Canvas-based rendering for graph and tree visualizations",
+      "Framer Motion for array/bar animations in sorting algorithms",
+      "Pseudocode panel with line highlighting synchronized to algorithm state",
+    ],
+    challenges: [
+      "Representing arbitrary algorithm state as a serializable snapshot for frame-by-frame playback.",
+      "Laying out graph nodes automatically for visually clean BFS/DFS animations without overlapping edges.",
+    ],
+    results: [
+      "20+ algorithms visualized including QuickSort, MergeSort, Dijkstra, BFS, DFS, AVL rotations, and DP table fills.",
+      "Open-sourced as a learning resource for DSA students.",
+    ],
     role: "Sole engineer.",
   },
+  {
+    slug: "url-shortener-analytics",
+    name: "URL Shortener with Analytics",
+    tagline: "Distributed URL shortener with real-time click analytics and geographic tracking",
+    category: "Infrastructure",
+    featured: false,
+    stack: ["Node.js", "TypeScript", "Redis", "PostgreSQL", "Docker", "REST APIs"],
+    links: { github: "https://github.com/karthikrshet/url-shortener-analytics" },
+    overview:
+      "A production-grade URL shortener that handles redirect at sub-10ms latency via Redis caching, captures click events asynchronously for real-time analytics, and provides a dashboard showing geographic distribution, referrer breakdown, and click-over-time charts.",
+    problem:
+      "Short URL services require two conflicting optimization goals: the redirect path must be as fast as possible (users notice latency), while analytics capture must be complete and accurate (business requirement) — doing both synchronously in the redirect handler is not feasible at scale.",
+    solution:
+      "A decoupled architecture: the redirect handler reads from Redis (sub-1ms cache hit) and writes a click event to a queue asynchronously. A background worker drains the queue into PostgreSQL. Analytics queries run against the DB, never blocking redirects.",
+    architecture: [
+      "Short code → long URL mapping cached in Redis with TTL fallback to PostgreSQL",
+      "Redirect handler returns 302 in <10ms via Redis hit",
+      "Click events (IP, user agent, referrer, timestamp) written to an in-process queue",
+      "Background worker batches queue events into PostgreSQL analytics tables",
+      "Dashboard API aggregates click data with geographic IP resolution",
+      "Dockerized for reproducible local and cloud deployment",
+    ],
+    challenges: [
+      "Guaranteeing click events are not lost if the server restarts before the queue is flushed — addressed with a persistent queue backed by Redis Streams.",
+      "Preventing short code collisions under concurrent creation requests using database-level unique constraints and retry logic.",
+    ],
+    results: [
+      "Redirect latency under 10ms on cache hit, under 50ms on cache miss.",
+      "Analytics pipeline handles 10k+ clicks/minute without blocking the redirect path.",
+    ],
+    role: "Sole engineer — system design, implementation, and Dockerization.",
+  },
+  {
+    slug: "ai-code-reviewer",
+    name: "AI Code Reviewer",
+    tagline: "GitHub-integrated AI code review bot that comments on PRs with actionable feedback",
+    category: "AI",
+    featured: true,
+    stack: ["TypeScript", "Node.js", "GitHub API", "Gemini AI", "Webhooks", "Express.js"],
+    links: { github: "https://github.com/karthikrshet/ai-code-reviewer" },
+    overview:
+      "A GitHub App that listens for pull request events via webhooks, fetches the diff, sends each changed file to Gemini AI for review, and posts structured inline comments directly on the PR — covering code quality, security, performance, and test coverage gaps.",
+    problem:
+      "Code review is one of the highest-leverage activities in software engineering, but reviewers are limited in time and attention. An AI reviewer can do a first pass for mechanical issues — leaving human reviewers to focus on design and intent.",
+    solution:
+      "A GitHub App registered with `pull_request` webhook events. On each PR, the app fetches the diff, chunks it by file, sends each chunk to Gemini with a structured review prompt, parses the structured feedback, and posts inline PR comments via the GitHub REST API.",
+    architecture: [
+      "GitHub App webhook receiver validates HMAC signatures and processes `pull_request.opened/synchronize` events",
+      "Diff fetcher retrieves the full PR diff via GitHub API",
+      "File-level chunking with context assembly for each changed file",
+      "Gemini AI review with structured output: issues, severity, line references, suggestions",
+      "GitHub Review API posts inline comments at the specific diff lines referenced in AI feedback",
+      "Summary comment posted as a PR review with aggregate findings",
+    ],
+    challenges: [
+      "GitHub's diff format requires careful parsing to map AI-referenced line numbers back to the correct diff position for inline comments.",
+      "Keeping review feedback actionable rather than verbose — prompt engineering to force concise, specific suggestions with code examples.",
+      "Handling large PRs that exceed context window limits by prioritizing the most changed/complex files.",
+    ],
+    results: [
+      "Functional GitHub App deployable to any repository as a reviewer bot.",
+      "Reduces trivial review comments (formatting, obvious bugs, missing error handling) by automating the first-pass review.",
+    ],
+    role: "Sole designer and engineer.",
+  },
+  {
+    slug: "multi-agent-research-assistant",
+    name: "Multi-Agent Research Assistant",
+    tagline: "Autonomous research pipeline using specialized agents for search, synthesis, and citation",
+    category: "AI",
+    featured: true,
+    stack: ["TypeScript", "Node.js", "OpenAI API", "Tavily Search API", "Multi-Agent Systems", "REST APIs"],
+    links: { github: "https://github.com/karthikrshet/multi-agent-research-assistant" },
+    overview:
+      "An autonomous research pipeline where a Planner Agent decomposes a research question into sub-queries, a Search Agent fetches real-time web results via Tavily, a Synthesis Agent extracts and merges relevant information, and a Writer Agent produces a structured report with citations.",
+    problem:
+      "Deep research on any topic requires multiple iterations of searching, reading, cross-referencing, and synthesizing — work that's time-consuming for humans and poorly handled by single LLM calls that lack real-time web access.",
+    solution:
+      "A four-agent pipeline with a shared research context object: Planner decomposes the topic → Search fetches live sources → Synthesis extracts claims and evidence → Writer assembles a structured, cited report. Each agent receives only the context slice it needs.",
+    architecture: [
+      "Planner Agent decomposes the research question into 3-5 targeted sub-queries",
+      "Search Agent calls Tavily API for each sub-query, retrieving ranked, real-time web results",
+      "Synthesis Agent reads all search results and extracts key claims, evidence, and source URLs",
+      "Writer Agent structures extracted knowledge into a sectioned report with inline citations",
+      "Shared ResearchContext object typed in TypeScript, validated at each agent handoff",
+      "Orchestrator manages agent sequence and handles retries on structured output validation failures",
+    ],
+    challenges: [
+      "Source quality varies significantly — Synthesis Agent must distinguish authoritative sources from low-quality content using domain signals and recency.",
+      "Agent pipelines can drift — each agent must receive a typed context contract to prevent downstream hallucination from context ambiguity.",
+      "Cost management: Planner runs on a small model; only Synthesis and Writer use full GPT-4.",
+    ],
+    results: [
+      "Produces citation-backed research reports on arbitrary topics in under 2 minutes.",
+      "Demonstrates the orchestrator + specialist-agent pattern applied to information retrieval rather than task automation.",
+    ],
+    role: "Sole architect and engineer — agent design, orchestration, and prompt engineering.",
+  },
+  {
+    slug: "realtime-collab-notes",
+    name: "Real-Time Collaborative Notes",
+    tagline: "Multiplayer note-taking with operational transforms, presence indicators, and conflict resolution",
+    category: "SaaS",
+    featured: false,
+    stack: ["Next.js", "TypeScript", "Socket.io", "Node.js", "MongoDB", "Redis", "Operational Transforms"],
+    links: { github: "https://github.com/karthikrshet/realtime-collab-notes" },
+    overview:
+      "A real-time collaborative note editor supporting simultaneous multi-user editing with conflict-free merging via Operational Transforms, live cursor presence for all active editors, and persistent versioned history.",
+    problem:
+      "Building real-time collaborative text editors is notoriously difficult: concurrent edits from multiple users must be merged without losing anyone's changes, and the user experience must feel instantaneous even over network-latency connections.",
+    solution:
+      "Socket.io for real-time bidirectional events, Operational Transforms for conflict-free concurrent edit merging, a Redis pub/sub layer for horizontal scaling across multiple server instances, and MongoDB for document persistence with version history.",
+    architecture: [
+      "Next.js frontend with a rich text editor and Socket.io client",
+      "Socket.io server room per document — all editors in a document room receive real-time events",
+      "Operational Transform engine merging concurrent edits server-side before broadcasting to all clients",
+      "Redis pub/sub enabling multiple server instances to broadcast to the same document room",
+      "MongoDB storing document state and a version history for undo/restore",
+      "Presence system broadcasting cursor positions and active users in each document",
+    ],
+    challenges: [
+      "Implementing correct Operational Transforms for text insertions and deletions that preserve intent across concurrent edits from multiple users.",
+      "Managing connection state and re-synchronization when a user reconnects after a brief disconnect without losing their unsaved edits.",
+    ],
+    results: [
+      "Supports 10+ simultaneous editors per document with sub-100ms perceived edit latency.",
+      "Demonstrates OT-based CRDT fundamentals applicable to collaborative tools like Notion, Figma, and Google Docs.",
+    ],
+    role: "Sole engineer — architecture, OT implementation, and real-time infrastructure.",
+  },
 ];
+

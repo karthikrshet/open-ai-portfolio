@@ -1,0 +1,94 @@
+---
+title: "Next.js App Router: Patterns I Use on Every Project"
+excerpt: "Server components, streaming, route groups, parallel routes, and the mental model shift that makes App Router click — from someone who's shipped multiple production apps with it."
+category: "Frontend Engineering"
+date: "2026-06-05"
+readingTime: "8 min read"
+---
+
+After building several production applications on Next.js App Router — including CodeMyFYP Academy, CareerByte AI, and this portfolio — I've settled on a set of patterns I reach for by default. Here they are.
+
+## Server Components as the default, Client Components as the exception
+
+The biggest mindset shift with App Router is starting from "this is a server component" and only adding `"use client"` when you actually need browser APIs, state, or event handlers.
+
+In practice, this means:
+- Data fetching lives in server components — no `useEffect`, no loading states for initial data
+- Interactive UI pieces (dropdowns, modals, chat widgets) are client components imported into server component trees
+- The boundary between them is explicit and deliberate
+
+The result: less JavaScript shipped to the browser, faster initial paint, and simpler data flow for the 80% of your UI that doesn't need interactivity.
+
+## Colocating data fetching with the component that uses it
+
+One of App Router's most underrated features: any server component can `async/await` directly. Instead of a central data-fetching layer, each component fetches exactly what it needs:
+
+```tsx
+// app/courses/page.tsx — no prop drilling needed
+export default async function CoursesPage() {
+  const courses = await db.courses.findMany({ where: { published: true } });
+  return <CourseGrid courses={courses} />;
+}
+```
+
+Next.js deduplicates identical `fetch()` calls within a request, so multiple components fetching the same endpoint don't result in multiple network calls.
+
+## Streaming with Suspense for perceived performance
+
+For pages with multiple expensive data sources, `Suspense` boundaries let the fast parts render immediately while the slow parts stream in:
+
+```tsx
+export default function DashboardPage() {
+  return (
+    <>
+      <Suspense fallback={<StatsSkeleton />}>
+        <DashboardStats />  {/* Slow DB query */}
+      </Suspense>
+      <Suspense fallback={<ActivitySkeleton />}>
+        <RecentActivity />  {/* Another slow query */}
+      </Suspense>
+    </>
+  );
+}
+```
+
+Each `Suspense` boundary resolves independently. The page doesn't wait for the slowest query before showing anything.
+
+## Route groups for layout organization
+
+Route groups (`(folder)`) let you organize routes without affecting the URL. I use them heavily on CodeMyFYP Academy:
+
+```
+app/
+  (auth)/          ← layout with auth-only sidebar
+    dashboard/
+    courses/
+  (marketing)/     ← layout with public navbar
+    /
+    about/
+```
+
+Same URL structure, completely different layouts, zero duplication.
+
+## Parallel Routes for side-by-side UIs
+
+For admin dashboards with a main panel and an always-visible details sidebar, parallel routes (`@slot`) are cleaner than lifting state:
+
+```
+app/admin/
+  layout.tsx        ← renders {children} and {sidebar}
+  @sidebar/
+    default.tsx
+  page.tsx
+```
+
+The sidebar can have its own loading state, its own error boundary, its own data fetching — completely independent of the main content.
+
+## What I always set up first
+
+1. `src/lib/db.ts` — Prisma or Drizzle singleton with connection pooling
+2. Route groups for auth vs. public layouts
+3. `middleware.ts` for JWT validation before any protected route renders
+4. Error and not-found pages per route group so failures degrade gracefully
+
+The App Router rewards upfront architecture decisions. The projects where I've had the smoothest development experience are the ones where I spent an extra hour on the folder structure before writing any feature code.

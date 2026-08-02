@@ -1,0 +1,39 @@
+---
+title: "Why Every Developer Should Solve 50 Hard LeetCode Problems"
+excerpt: "Not because interviews ask for them — but because hard problems rewire how you think about constraints, edge cases, and trade-offs in production systems."
+category: "DSA"
+date: "2026-07-20"
+readingTime: "5 min read"
+---
+
+I've solved 270 LeetCode problems — 68 Easy, 151 Medium, and 51 Hard. The Hard ones took the longest. They also taught me the most, and not just about algorithms.
+
+## Hard problems teach constraint thinking
+
+Easy and Medium problems usually have one obvious approach and one subtle optimization. Hard problems routinely require you to hold three or four competing constraints simultaneously and find the path that satisfies all of them.
+
+That's exactly what production engineering looks like. Building a payment gateway that must be idempotent, consistent, and low-latency under concurrent requests isn't an algorithm problem — but the mental habit of reasoning about constraints in tension is the same skill.
+
+## The pattern recognition compounds
+
+After your 10th dynamic programming problem, you stop searching for the approach and start recognizing the shape of the problem. After your 30th graph problem, cycle detection becomes instinct.
+
+Hard problems build a richer catalog of patterns than Medium problems can, simply because Hard problems often combine two or three techniques that Medium problems present in isolation.
+
+## My favorites and why
+
+**[Sliding Window Maximum](https://leetcode.com/problems/sliding-window-maximum/)** — Forces you to think about monotonic deques. Once you see that structure, you start reaching for it in real scenarios like streaming window analytics.
+
+**[Word Ladder II](https://leetcode.com/problems/word-ladder-ii/)** — BFS with path reconstruction. The key insight (building the graph level-by-level rather than all at once) shows up in any problem where you want shortest paths but also want to enumerate them.
+
+**[Merge k Sorted Lists](https://leetcode.com/problems/merge-k-sorted-lists/)** — Teaches the heap-based merge that underpins external sort, log aggregation, and database merge joins.
+
+## The acceptance rate illusion
+
+My acceptance rate is 97.8% (361/369 submissions accepted). People assume that means I get everything right first try. I don't — I'm just careful to not submit until I've traced through edge cases on paper. That habit of manual tracing before running code is the real skill I'd recommend building.
+
+## What I'd tell my past self
+
+Start Hard problems earlier. The first ten will be painful. The discomfort is the signal that your pattern library is growing. Push through it — Medium problems alone don't provide the same growth.
+
+Also: read editorial solutions for Hard problems you couldn't solve, even after you pass them with a suboptimal approach. The editorial often reveals a 20-line solution to a problem where I wrote 60. That gap is always instructive.
