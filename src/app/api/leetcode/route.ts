@@ -2,9 +2,9 @@ import { NextResponse } from "next/server";
 
 // ─── Fallback (accurate as of Aug 2026) ─────────────────────────────────────
 const FALLBACK = {
-  total: 270,
+  total: 274,
   easy: 68,
-  medium: 151,
+  medium: 155,
   hard: 51,
   ranking: 578207,
   totalSubmissions: 369,

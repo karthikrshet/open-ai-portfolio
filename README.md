@@ -5,7 +5,7 @@
 **AI Engineer · Full Stack Developer · Founder @ CodeMyFYP**
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-Live-6366f1?style=flat-square&logo=vercel&logoColor=white)](https://karthik-rajesh-shet.vercel.app)
-[![LeetCode](https://img.shields.io/badge/LeetCode-270%20Solved-f59e0b?style=flat-square&logo=leetcode&logoColor=white)](https://leetcode.com/u/karthikrshet/)
+[![LeetCode](https://img.shields.io/badge/LeetCode-274%20Solved-f59e0b?style=flat-square&logo=leetcode&logoColor=white)](https://leetcode.com/u/karthikrshet/)
 [![GitHub](https://img.shields.io/badge/GitHub-karthikrshet-181717?style=flat-square&logo=github)](https://github.com/karthikrshet)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/karthik-rajesh-shet)
 [![License](https://img.shields.io/badge/License-MIT-22c55e?style=flat-square)](LICENSE)

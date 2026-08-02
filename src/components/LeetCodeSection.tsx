@@ -10,7 +10,7 @@ const POLL_MS      = 2 * 60 * 1000; // 2 minutes
 
 // ── Fallback so UI never shows empty while loading ───────────────────────────
 const FALLBACK_STATS = {
-  total: 270, easy: 68, medium: 151, hard: 51,
+  total: 274, easy: 68, medium: 155, hard: 51,
   ranking: 578207, totalSubmissions: 369,
   acceptedSubmissions: 361, acceptanceRate: 97.8,
   isFallback: true, fetchedAt: "",
