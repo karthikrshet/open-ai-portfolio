@@ -20,7 +20,7 @@
 
 A cinematic, high-performance developer portfolio built with Next.js 15 and TypeScript. Features a scroll-driven frame animation (Apple-style), real-time LeetCode stats, an AI recruiter chat widget, and a command palette — all rendered over a glassmorphism design system.
 
-**Live:** [karthik-rajesh-shet.vercel.app](https://karthik-rajesh-shet.vercel.app)
+**Live:** [karthikrajeshshet.vercel.app](https://karthikrajeshshet.vercel.app)
 
 ---
 
@@ -118,8 +118,8 @@ portfolio/
 
 ```bash
 # Clone the repository
-git clone https://github.com/karthikrshet/karthik-portfolio-nextjs.git
-cd karthik-portfolio-nextjs/portfolio
+git clone https://github.com/karthikrshet/open-ai-portfolio.git
+cd open-ai-portfolio
 
 # Install dependencies
 npm install
@@ -157,9 +157,9 @@ npm start
 
 | Metric | Value |
 |---|---|
-| Total Solved | 270 |
+| Total Solved | 274 |
 | Easy | 68 |
-| Medium | 151 |
+| Medium | 155 |
 | Hard | 51 |
 | Total Submissions | 369 |
 | Accepted Submissions | 361 |
@@ -168,7 +168,7 @@ npm start
 
 ```
 Easy    ████████░░░░░░░░░░░░░  68  problems
-Medium  ████████████████░░░░░  151 problems
+Medium  ████████████████░░░░░  155 problems
 Hard    ████████████░░░░░░░░░  51  problems
 ```
 
@@ -191,7 +191,7 @@ Hard    ████████████░░░░░░░░░  51  pro
 
 | Platform | Link |
 |---|---|
-| Portfolio | [karthik-rajesh-shet.vercel.app](https://karthik-rajesh-shet.vercel.app) |
+| Portfolio | [karthikrajeshshet.vercel.app](https://karthikrajeshshet.vercel.app) |
 | LinkedIn | [linkedin.com/in/karthik-rajesh-shet](https://linkedin.com/in/karthik-rajesh-shet) |
 | GitHub | [github.com/karthikrshet](https://github.com/karthikrshet) |
 | LeetCode | [leetcode.com/u/karthikrshet](https://leetcode.com/u/karthikrshet/) |
