@@ -261,7 +261,7 @@ export const projects: Project[] = [
     category: "AI",
     featured: true,
     stack: ["TypeScript", "Node.js", "Gemini AI", "Vector Embeddings", "Cosine Similarity", "Next.js", "PostgreSQL"],
-    links: { github: "https://github.com/karthikrshet/rag-chat-engine" },
+    links: {},
     overview:
       "A full Retrieval-Augmented Generation pipeline that embeds a custom knowledge corpus into vector space, retrieves semantically relevant chunks on each query, and feeds them as context to Gemini AI — grounding every response in real source documents rather than hallucinated knowledge.",
     problem:
@@ -295,7 +295,7 @@ export const projects: Project[] = [
     category: "Open Source",
     featured: false,
     stack: ["React.js", "TypeScript", "Canvas API", "Framer Motion", "Tailwind CSS"],
-    links: { github: "https://github.com/karthikrshet/dsa-visualizer" },
+    links: {},
     overview:
       "An interactive web application that animates 20+ data structure and algorithm implementations step-by-step — sorting algorithms, graph traversals, tree operations, and dynamic programming — with speed controls and live pseudocode highlighting.",
     problem:
@@ -326,7 +326,7 @@ export const projects: Project[] = [
     category: "Infrastructure",
     featured: false,
     stack: ["Node.js", "TypeScript", "Redis", "PostgreSQL", "Docker", "REST APIs"],
-    links: { github: "https://github.com/karthikrshet/url-shortener-analytics" },
+    links: {},
     overview:
       "A production-grade URL shortener that handles redirect at sub-10ms latency via Redis caching, captures click events asynchronously for real-time analytics, and provides a dashboard showing geographic distribution, referrer breakdown, and click-over-time charts.",
     problem:
@@ -358,7 +358,7 @@ export const projects: Project[] = [
     category: "AI",
     featured: true,
     stack: ["TypeScript", "Node.js", "GitHub API", "Gemini AI", "Webhooks", "Express.js"],
-    links: { github: "https://github.com/karthikrshet/ai-code-reviewer" },
+    links: {},
     overview:
       "A GitHub App that listens for pull request events via webhooks, fetches the diff, sends each changed file to Gemini AI for review, and posts structured inline comments directly on the PR — covering code quality, security, performance, and test coverage gaps.",
     problem:
@@ -391,7 +391,7 @@ export const projects: Project[] = [
     category: "AI",
     featured: true,
     stack: ["TypeScript", "Node.js", "OpenAI API", "Tavily Search API", "Multi-Agent Systems", "REST APIs"],
-    links: { github: "https://github.com/karthikrshet/multi-agent-research-assistant" },
+    links: {},
     overview:
       "An autonomous research pipeline where a Planner Agent decomposes a research question into sub-queries, a Search Agent fetches real-time web results via Tavily, a Synthesis Agent extracts and merges relevant information, and a Writer Agent produces a structured report with citations.",
     problem:
@@ -424,7 +424,7 @@ export const projects: Project[] = [
     category: "SaaS",
     featured: false,
     stack: ["Next.js", "TypeScript", "Socket.io", "Node.js", "MongoDB", "Redis", "Operational Transforms"],
-    links: { github: "https://github.com/karthikrshet/realtime-collab-notes" },
+    links: {},
     overview:
       "A real-time collaborative note editor supporting simultaneous multi-user editing with conflict-free merging via Operational Transforms, live cursor presence for all active editors, and persistent versioned history.",
     problem:
