@@ -2,10 +2,10 @@ export const profile = {
   name: "Karthik Rajesh Shet",
   titles: [
     "Software Engineer",
-    "Backend Engineer",
+    "AI Engineer",
     "Full Stack Developer",
-    "GTM Engineer",
-    "AI Application Developer",
+    "AI Builder",
+    "Founder & CEO",
   ],
   tagline: "I Build AI Systems That Replace Manual Work",
   subheadline:
@@ -16,7 +16,7 @@ export const profile = {
   links: {
     linkedin: "https://linkedin.com/in/karthik-rajesh-shet",
     github: "https://github.com/karthikrshet",
-    website: "https://karthik-rajesh-shet.vercel.app",
+    website: "https://karthikrajeshshet.vercel.app",
     codemyfyp: "https://codemyfyp.com",
     academy: "https://academy.codemyfyp.com",
     twitter: "https://x.com/",
@@ -24,7 +24,7 @@ export const profile = {
   },
   githubUsername: "karthikrshet",
   summary:
-    "Results-driven Software Engineer, GTM Engineer, and Founder with proven experience architecting scalable SaaS platforms, EdTech systems, enterprise web applications, and go-to-market technical infrastructure. Expert in backend engineering, full stack development, GTM engineering, REST API design, microservices architecture, system design, database optimization, and cloud deployment. Track record of leading and mentoring 30+ engineers, delivering 15+ production applications, integrating AI capabilities via the OpenAI API, and building GTM tooling including SEO infrastructure, analytics pipelines, llms.txt for AI crawler discoverability, and marketing automation workflows.",
+    "Results-driven Software Engineer, AI Engineer, Full Stack Developer, and Founder with proven experience building agentic AI systems, scalable SaaS platforms, EdTech products, and enterprise web applications. Expert in AI application development, backend engineering, full stack development, REST API design, microservices architecture, system design, and cloud deployment. Track record of leading and mentoring 30+ engineers, shipping 15+ production applications, and building multi-agent AI systems using OpenAI API, RAG pipelines, and LLM orchestration.",
   stats: [
     { label: "Production Apps Shipped", value: 15, suffix: "+" },
     { label: "Engineers Mentored", value: 30, suffix: "+" },
@@ -40,7 +40,7 @@ export const profile = {
     "Cloud & DevOps": ["AWS", "Docker", "CI/CD", "GitHub Actions", "Linux", "Nginx", "Render", "Vercel", "SSH Deployment"],
     "AI & Integrations": ["OpenAI API", "AI Content Generation", "Prompt Engineering", "Kafka", "PhonePe", "Payment Gateway Integration"],
     "Testing & Tools": ["Jest", "Unit Testing", "Postman", "Git", "GitHub", "npm", "Yarn"],
-    "GTM Engineering": ["Technical SEO", "JSON-LD Schema", "Sitemap Generation", "llms.txt", "OpenGraph", "Lighthouse Optimization", "Analytics Pipelines", "Marketing Automation"],
+    "AI & SEO Tooling": ["Technical SEO", "JSON-LD Schema", "Sitemap Generation", "llms.txt", "OpenGraph", "Lighthouse Optimization", "Analytics Pipelines", "Marketing Automation"],
     Architecture: ["System Design", "Distributed Systems", "SOLID Principles", "Design Patterns", "OOP", "Event-Driven Architecture"],
     "Core CS": ["Data Structures & Algorithms", "Agile Scrum", "SDLC", "Performance Optimization", "Caching Strategies"],
   },
@@ -89,7 +89,7 @@ export const experience = [
       "Architected secure authentication systems incorporating JWT, RBAC, OAuth 2.0, bcrypt, and API rate limiting; designed and deployed CI/CD pipelines using GitHub Actions and Docker, cutting release cycles from days to hours.",
       "Led and mentored 30+ interns and junior developers across 10+ live Agile projects, establishing sprint workflows, pull request standards, and structured onboarding.",
       "Optimized backend performance through Redis caching, PostgreSQL indexed queries, and connection pooling, improving API throughput and scalability.",
-      "Engineered GTM infrastructure including technical SEO pipelines, JSON-LD structured data, Next.js sitemap generation, llms.txt for AI crawler discoverability, and Lighthouse/PageSpeed optimization.",
+      "Built technical SEO infrastructure including JSON-LD structured data, Next.js sitemap generation, llms.txt for AI crawler discoverability, OpenGraph metadata, and Lighthouse/PageSpeed optimization for all production deployments.",
     ],
     tags: ["Node.js", "TypeScript", "PostgreSQL", "Redis", "Docker", "GitHub Actions"],
   },

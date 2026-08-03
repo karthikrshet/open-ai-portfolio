@@ -14,7 +14,7 @@ import { profile } from "@/data/profile";
 import { faqs } from "@/data/faq";
 
 export const metadata: Metadata = {
-  metadataBase: new URL("https://karthik-rajesh-shet.vercel.app"),
+  metadataBase: new URL("https://karthikrajeshshet.vercel.app"),
   title: {
     default: `${profile.name} — AI Engineer, Founder & Product Builder`,
     template: `%s — ${profile.name}`,
@@ -25,7 +25,8 @@ export const metadata: Metadata = {
     "AI Engineer",
     "Software Engineer",
     "Full Stack Developer",
-    "GTM Engineer",
+    "AI Builder",
+    "Founder",
     "CodeMyFYP",
     "System Design",
     "Multi-Agent Systems",

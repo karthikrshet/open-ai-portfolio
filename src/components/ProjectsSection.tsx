@@ -7,7 +7,7 @@ import { projects } from "@/data/projects";
 
 export default function ProjectsSection() {
   return (
-    <section id="projects" className="border-b border-base-700/60 py-20">
+    <section id="projects" className="border-b border-base-700/60 py-14 md:py-20">
       <div className="container-page">
         <p className="pill mb-4 w-fit">Proof of Engineering</p>
         <h2 className="section-heading mb-2">Featured Projects</h2>
@@ -20,7 +20,7 @@ export default function ProjectsSection() {
           </Link>
         </div>
 
-        <div className="grid gap-5 md:grid-cols-2">
+        <div className="grid gap-4 md:grid-cols-2">
           {projects.filter((p) => p.featured).map((p, i) => (
             <motion.div
               key={p.slug}

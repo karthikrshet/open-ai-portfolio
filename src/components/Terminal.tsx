@@ -118,7 +118,7 @@ export default function Terminal() {
   }
 
   return (
-    <section id="terminal" className="border-b border-base-700/60 py-20">
+    <section id="terminal" className="border-b border-base-700/60 py-14 md:py-20">
       <div className="container-page">
         <p className="pill mb-4 w-fit">Developer Console</p>
         <h2 className="section-heading mb-6">Try the terminal</h2>

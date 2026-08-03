@@ -8,7 +8,7 @@ const icons = { rocket: Rocket, "graduation-cap": GraduationCap } as const;
 
 export default function ExperienceTimeline() {
   return (
-    <section id="experience" className="border-b border-base-700/60 py-20">
+    <section id="experience" className="border-b border-base-700/60 py-14 md:py-20">
       <div className="container-page">
         <p className="pill mb-4 w-fit">Career</p>
         <h2 className="section-heading mb-2">Work Experience</h2>
@@ -17,7 +17,7 @@ export default function ExperienceTimeline() {
           production AI systems.
         </p>
 
-        <div className="relative space-y-8 border-l border-base-700 pl-8">
+        <div className="relative space-y-6 border-l border-base-700 pl-6 md:pl-8">
           {experience.map((exp, i) => {
             const Icon = icons[exp.icon as keyof typeof icons] ?? Rocket;
             return (
@@ -29,10 +29,10 @@ export default function ExperienceTimeline() {
                 transition={{ duration: 0.4, delay: i * 0.08 }}
                 className="relative"
               >
-                <span className="absolute -left-[41px] flex h-7 w-7 items-center justify-center rounded-full border border-cyanAccent-500/50 bg-base-900">
+                <span className="absolute -left-[37px] flex h-7 w-7 items-center justify-center rounded-full border border-cyanAccent-500/50 bg-base-900 md:-left-[41px]">
                   <Icon size={13} className="text-cyanAccent-400" />
                 </span>
-                <div className="card-surface rounded-2xl p-6">
+                <div className="card-surface rounded-2xl p-4 md:p-6">
                   <div className="flex flex-wrap items-baseline justify-between gap-2">
                     <h3 className="font-display text-lg font-semibold text-white">{exp.role}</h3>
                     <span className="text-xs text-slate-500">{exp.period}</span>

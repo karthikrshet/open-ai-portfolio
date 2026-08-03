@@ -8,7 +8,7 @@ export default function FAQSection() {
   const [open, setOpen] = useState<number | null>(0);
 
   return (
-    <section id="faq" className="border-b border-base-700/60 py-20">
+    <section id="faq" className="border-b border-base-700/60 py-14 md:py-20">
       <div className="container-page max-w-3xl">
         <p className="pill mb-4 w-fit">
           <HelpCircle size={13} /> Frequently Asked

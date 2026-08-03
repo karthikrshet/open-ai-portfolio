@@ -6,7 +6,7 @@ import { profile } from "@/data/profile";
 
 export default function CertificationsSection() {
   return (
-    <section id="achievements" className="border-b border-base-700/60 py-20">
+    <section id="achievements" className="border-b border-base-700/60 py-14 md:py-20">
       <div className="container-page">
         <p className="pill mb-4 w-fit">Recognition</p>
         <h2 className="section-heading mb-10">Certifications &amp; Achievements</h2>

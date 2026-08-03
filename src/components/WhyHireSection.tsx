@@ -35,7 +35,7 @@ const pillars = [
 
 export default function WhyHireSection() {
   return (
-    <section className="border-b border-base-700/60 py-16">
+    <section className="border-b border-base-700/60 py-12 md:py-16">
       <div className="container-page">
         <p className="pill mb-4 w-fit">For Recruiters & Hiring Managers</p>
         <h2 className="section-heading mb-2">Why should this engineer be hired?</h2>

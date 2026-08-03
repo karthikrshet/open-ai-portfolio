@@ -62,7 +62,7 @@ export default function ContactSection() {
   }
 
   return (
-    <section id="contact" className="py-20">
+    <section id="contact" className="py-14 md:py-20">
       <div className="container-page">
         <p className="pill mb-4 w-fit">Get in Touch</p>
 
@@ -72,7 +72,7 @@ export default function ContactSection() {
 
         <p className="mb-10 max-w-2xl text-slate-400">
           Open to Software Engineering, AI Engineering,
-          Full Stack Development, GTM Engineering,
+          Full Stack Development, AI Building,
           Freelance Projects, and Startup Opportunities.
         </p>
 

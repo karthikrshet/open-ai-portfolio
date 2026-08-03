@@ -14,7 +14,7 @@ const badges = [
 
 export default function About() {
   return (
-    <section id="about" className="border-b border-base-700/60 py-20">
+    <section id="about" className="border-b border-base-700/60 py-14 md:py-20">
       <div className="container-page">
         <p className="pill mb-4 w-fit">About</p>
         <div className="flex flex-col gap-8 md:flex-row md:items-start">
@@ -23,7 +23,7 @@ export default function About() {
             alt={profile.name}
             width={220}
             height={260}
-            className="h-56 w-44 flex-shrink-0 rounded-2xl border border-base-700 object-cover md:h-64 md:w-52"
+            className="mx-auto h-48 w-36 flex-shrink-0 rounded-2xl border border-base-700 object-cover sm:h-56 sm:w-44 md:mx-0 md:h-64 md:w-52"
           />
           <div>
             <h2 className="section-heading mb-6">Engineer, founder, and systems thinker</h2>

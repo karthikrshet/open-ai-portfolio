@@ -7,7 +7,7 @@ export const faqs = [
   {
     question: "What does Karthik Rajesh Shet specialize in?",
     answer:
-      "Backend engineering (Node.js, Express.js, REST APIs, microservices), full stack development (React.js, Next.js, TypeScript), AI engineering (OpenAI API, multi-agent systems, RAG, prompt engineering), system design, database optimization (PostgreSQL, MongoDB, Redis), and GTM engineering (technical SEO, llms.txt, structured data).",
+      "Backend engineering (Node.js, Express.js, REST APIs, microservices), full stack development (React.js, Next.js, TypeScript), AI engineering (OpenAI API, multi-agent systems, RAG, prompt engineering), system design, database optimization (PostgreSQL, MongoDB, Redis), and cloud infrastructure (AWS, Docker, CI/CD, GitHub Actions).",
   },
   {
     question: "What company did Karthik Rajesh Shet found?",
@@ -37,7 +37,7 @@ export const faqs = [
   {
     question: "What kind of roles is Karthik Rajesh Shet looking for?",
     answer:
-      "He is open to Staff Engineer, Senior AI Engineer, Founding Engineer, and Engineering Manager roles, particularly at companies building AI-native products or scaling SaaS platforms.",
+      "He is open to Senior Software Engineer, Senior AI Engineer, Founding Engineer, AI Builder, and Engineering Manager roles, particularly at companies building AI-native products, agentic systems, or scaling SaaS platforms.",
   },
   {
     question: "How can I contact Karthik Rajesh Shet?",
