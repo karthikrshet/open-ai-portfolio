@@ -1,6 +1,6 @@
 <div align="center">
 
-# Karthik Rajesh Shet — Portfolio
+# Karthik Rajesh Shet — Portfolio  
 
 **AI Engineer · Full Stack Developer · Founder @ CodeMyFYP**
 
