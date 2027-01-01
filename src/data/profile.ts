@@ -16,7 +16,7 @@ export const profile = {
   links: {
     linkedin: "https://linkedin.com/in/karthik-rajesh-shet",
     github: "https://github.com/karthikrshet",
-    website: "https://karthikrajeshshet.vercel.app",
+    website: "https://karthikshet.com",
     codemyfyp: "https://codemyfyp.com",
     academy: "https://academy.codemyfyp.com",
     twitter: "https://x.com/",

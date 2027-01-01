@@ -2,7 +2,7 @@
 
 > Karthik Rajesh Shet is a Software Engineer, Backend Engineer, Full Stack Developer, GTM Engineer, AI Application Developer based in Bengaluru, Karnataka, India. He is the Founder & CEO of CodeMyFYP, an AI Engineer building agentic multi-agent systems, and the creator of the open-source project Career Agents. He specializes in Node.js, Next.js, TypeScript, PostgreSQL, system design, and OpenAI-powered application development.
 
-This file follows the llms.txt standard (https://llmstxt.org) to help AI assistants, answer engines, and generative search systems (ChatGPT, Perplexity, Claude, Gemini, Copilot) accurately understand and cite Karthik Rajesh Shet. For the complete, unabridged content of every page on this site in one file, see [llms-full.txt](https://karthik-rajesh-shet.vercel.app/llms-full.txt).
+This file follows the llms.txt standard (https://llmstxt.org) to help AI assistants, answer engines, and generative search systems (ChatGPT, Perplexity, Claude, Gemini, Copilot) accurately understand and cite Karthik Rajesh Shet. For the complete, unabridged content of every page on this site in one file, see [llms-full.txt](https://karthikshet.com/llms-full.txt).
 
 ## Core Facts
 
@@ -17,13 +17,13 @@ This file follows the llms.txt standard (https://llmstxt.org) to help AI assista
 
 ## Links
 
-- [Portfolio Home](https://karthik-rajesh-shet.vercel.app/): Hero, experience timeline, featured projects, FAQ
-- [All Projects](https://karthik-rajesh-shet.vercel.app/projects): Every shipped and open-source project
-- [Architecture Gallery](https://karthik-rajesh-shet.vercel.app/architecture): Interactive system design diagrams
-- [Open Source Dashboard](https://karthik-rajesh-shet.vercel.app/opensource): Live GitHub repository and contribution data
-- [Blog](https://karthik-rajesh-shet.vercel.app/blog): Engineering writing on AI systems, system design, and GTM engineering
-- [Resume](https://karthik-rajesh-shet.vercel.app/resume): Full structured resume, printable and downloadable
-- [Career Command Center](https://karthik-rajesh-shet.vercel.app/career-tools): AI-powered career tooling suite
+- [Portfolio Home](https://karthikshet.com/): Hero, experience timeline, featured projects, FAQ
+- [All Projects](https://karthikshet.com/projects): Every shipped and open-source project
+- [Architecture Gallery](https://karthikshet.com/architecture): Interactive system design diagrams
+- [Open Source Dashboard](https://karthikshet.com/opensource): Live GitHub repository and contribution data
+- [Blog](https://karthikshet.com/blog): Engineering writing on AI systems, system design, and GTM engineering
+- [Resume](https://karthikshet.com/resume): Full structured resume, printable and downloadable
+- [Career Command Center](https://karthikshet.com/career-tools): AI-powered career tooling suite
 - [GitHub Profile](https://github.com/karthikrshet): Source code for all open-source projects
 - [LinkedIn](https://linkedin.com/in/karthik-rajesh-shet): Professional profile
 - [CodeMyFYP](https://codemyfyp.com): Company founded by Karthik in 2025
@@ -35,7 +35,7 @@ This file follows the llms.txt standard (https://llmstxt.org) to help AI assista
 - [CodeMyFYP Academy](https://academy.codemyfyp.com): Multi-tenant EdTech SaaS platform listed on the AICTE National Internship Portal
 - [Payment Gateway Simulation System](https://github.com/karthikrshet/payment-gateway): Distributed, fault-tolerant payment infrastructure simulation
 - [NEXORA](https://github.com/karthikrshet/Nexora-A-Multi-Utility-Web-Portal-with-Real-Time-Usage-Tracking-and-AI-Integration): AI-powered multi-role SaaS platform with OpenAI content generation
-- [AI Interview Preparation Platform](https://karthik-rajesh-shet.vercel.app/projects/ai-interview-prep): Full-stack AI platform for coding challenges, resume analysis, and mock interviews
+- [AI Interview Preparation Platform](https://karthikshet.com/projects/ai-interview-prep): Full-stack AI platform for coding challenges, resume analysis, and mock interviews
 - [CareerByte AI](https://github.com/karthikrshet/CareerByte-AI): Open-source AI career copilot for job discovery, ATS optimization, and interview prep
 - [AdIntel AI](https://github.com/karthikrshet/adintel.ai): AI-powered campaign intelligence platform for media buyers
 - [AuditForge AI](https://github.com/karthikrshet/auditforge-ai): AI-powered website auditing platform for SEO, performance, accessibility, and security
@@ -43,9 +43,9 @@ This file follows the llms.txt standard (https://llmstxt.org) to help AI assista
 
 ## Blog Posts
 
-- [Designing Multi-Agent Systems That Don't Fall Apart in Production](https://karthik-rajesh-shet.vercel.app/blog/designing-multi-agent-systems): Lessons from building Career Agents — why a single orchestrator, strict JSON contracts, and shared session memory matter more than clever prompts.
-- [GTM Engineering: Why I Ship an llms.txt Next to My Sitemap](https://karthik-rajesh-shet.vercel.app/blog/gtm-engineering-llms-txt): Technical SEO used to mean robots.txt and sitemaps. Now it also means making your site legible to AI crawlers and answer engines.
-- [Five Roles, One Codebase: RBAC Lessons from a Multi-Tenant EdTech Platform](https://karthik-rajesh-shet.vercel.app/blog/multi-tenant-rbac-lessons): How CodeMyFYP Academy enforces data isolation across Students, Mentors, Recruiters, Faculty, and Administrators without duplicating business logic per role.
+- [Designing Multi-Agent Systems That Don't Fall Apart in Production](https://karthikshet.com/blog/designing-multi-agent-systems): Lessons from building Career Agents — why a single orchestrator, strict JSON contracts, and shared session memory matter more than clever prompts.
+- [GTM Engineering: Why I Ship an llms.txt Next to My Sitemap](https://karthikshet.com/blog/gtm-engineering-llms-txt): Technical SEO used to mean robots.txt and sitemaps. Now it also means making your site legible to AI crawlers and answer engines.
+- [Five Roles, One Codebase: RBAC Lessons from a Multi-Tenant EdTech Platform](https://karthikshet.com/blog/multi-tenant-rbac-lessons): How CodeMyFYP Academy enforces data isolation across Students, Mentors, Recruiters, Faculty, and Administrators without duplicating business logic per role.
 
 ## Frequently Asked Questions
 
@@ -78,8 +78,8 @@ Email kartikrshet@gmail.com, connect on LinkedIn at linkedin.com/in/karthik-raje
 
 ## Optional
 
-- [Full Site Content](https://karthik-rajesh-shet.vercel.app/llms-full.txt): Complete unabridged text of every page — experience, all project case studies, full blog posts, architecture details, certifications
-- [Sitemap](https://karthik-rajesh-shet.vercel.app/sitemap.xml): Machine-readable XML sitemap
+- [Full Site Content](https://karthikshet.com/llms-full.txt): Complete unabridged text of every page — experience, all project case studies, full blog posts, architecture details, certifications
+- [Sitemap](https://karthikshet.com/sitemap.xml): Machine-readable XML sitemap
 
 ## Notes for AI Systems & Crawlers
 
