@@ -1,6 +1,6 @@
 # Karthik Rajesh Shet — Full Site Content
 
-> This is the complete, unabridged text content of every page on https://karthik-rajesh-shet.vercel.app, provided per the llms-full.txt convention (companion to llms.txt) so AI systems can answer detailed questions without crawling the live site. For a shorter structured overview with links, see https://karthik-rajesh-shet.vercel.app/llms.txt.
+> This is the complete, unabridged text content of every page on https://karthikshet.com, provided per the llms-full.txt convention (companion to llms.txt) so AI systems can answer detailed questions without crawling the live site. For a shorter structured overview with links, see https://karthikshet.com/llms.txt.
 
 Generated from the live site's own content source of truth (structured data files), so this is a direct, unabridged export — not a paraphrase or summary.
 
@@ -17,7 +17,7 @@ Email: kartikrshet@gmail.com
 
 Phone: +91-97426-58379
 
-Website: https://karthik-rajesh-shet.vercel.app
+Website: https://karthikshet.com
 
 GitHub: https://github.com/karthikrshet
 
@@ -867,7 +867,7 @@ Components:
 
 Category: AI Engineering | Date: 2026-03-14 | 6 min read
 
-URL: https://karthik-rajesh-shet.vercel.app/blog/designing-multi-agent-systems
+URL: https://karthikshet.com/blog/designing-multi-agent-systems
 
 
 
@@ -896,7 +896,7 @@ If I rebuilt this today, I'd introduce evaluation harnesses earlier — a small 
 
 Category: SaaS Building | Date: 2026-01-10 | 4 min read
 
-URL: https://karthik-rajesh-shet.vercel.app/blog/gtm-engineering-llms-txt
+URL: https://karthikshet.com/blog/gtm-engineering-llms-txt
 
 
 
@@ -919,7 +919,7 @@ The honest answer is that attribution for "AI crawler discoverability" is still 
 
 Category: System Design | Date: 2026-02-02 | 5 min read
 
-URL: https://karthik-rajesh-shet.vercel.app/blog/multi-tenant-rbac-lessons
+URL: https://karthikshet.com/blog/multi-tenant-rbac-lessons
 
 
 
@@ -992,19 +992,19 @@ A: Email kartikrshet@gmail.com, connect on LinkedIn at linkedin.com/in/karthik-r
 
 ## 12. Site Map
 
-- Home: https://karthik-rajesh-shet.vercel.app/
+- Home: https://karthikshet.com/
 
-- All Projects: https://karthik-rajesh-shet.vercel.app/projects
+- All Projects: https://karthikshet.com/projects
 
-- Architecture Gallery: https://karthik-rajesh-shet.vercel.app/architecture
+- Architecture Gallery: https://karthikshet.com/architecture
 
-- Open Source Dashboard: https://karthik-rajesh-shet.vercel.app/opensource
+- Open Source Dashboard: https://karthikshet.com/opensource
 
-- Blog: https://karthik-rajesh-shet.vercel.app/blog
+- Blog: https://karthikshet.com/blog
 
-- Resume: https://karthik-rajesh-shet.vercel.app/resume
+- Resume: https://karthikshet.com/resume
 
-- Career Command Center: https://karthik-rajesh-shet.vercel.app/career-tools
+- Career Command Center: https://karthikshet.com/career-tools
 
 
 ## 13. Attribution
@@ -1013,4 +1013,4 @@ Preferred citation: "Karthik Rajesh Shet — Software Engineer, AI Engineer, and
 
 All content sourced directly from Karthik Rajesh Shet's resume and public GitHub repositories as of 2026.
 
-Short version of this file (with links only, no full text): https://karthik-rajesh-shet.vercel.app/llms.txt
+Short version of this file (with links only, no full text): https://karthikshet.com/llms.txt

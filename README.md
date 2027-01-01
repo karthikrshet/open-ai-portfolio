@@ -4,7 +4,7 @@
 
 **AI Engineer · Full Stack Developer · Founder @ CodeMyFYP**
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-Live-6366f1?style=flat-square&logo=vercel&logoColor=white)](https://karthik-rajesh-shet.vercel.app)
+[![Portfolio](https://img.shields.io/badge/Portfolio-Live-6366f1?style=flat-square)](https://karthikshet.com)
 [![LeetCode](https://img.shields.io/badge/LeetCode-274%20Solved-f59e0b?style=flat-square&logo=leetcode&logoColor=white)](https://leetcode.com/u/karthikrshet/)
 [![GitHub](https://img.shields.io/badge/GitHub-karthikrshet-181717?style=flat-square&logo=github)](https://github.com/karthikrshet)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/karthik-rajesh-shet)
@@ -20,7 +20,7 @@
 
 A cinematic, high-performance developer portfolio built with Next.js 15 and TypeScript. Features a scroll-driven frame animation (Apple-style), real-time LeetCode stats, an AI recruiter chat widget, and a command palette — all rendered over a glassmorphism design system.
 
-**Live:** [karthikrajeshshet.vercel.app](https://karthikrajeshshet.vercel.app)
+**Live:** [karthikshet.com](https://karthikshet.com)
 
 ---
 
@@ -191,7 +191,7 @@ Hard    ████████████░░░░░░░░░  51  pro
 
 | Platform | Link |
 |---|---|
-| Portfolio | [karthikrajeshshet.vercel.app](https://karthikrajeshshet.vercel.app) |
+| Portfolio | [karthikshet.com](https://karthikshet.com) |
 | LinkedIn | [linkedin.com/in/karthik-rajesh-shet](https://linkedin.com/in/karthik-rajesh-shet) |
 | GitHub | [github.com/karthikrshet](https://github.com/karthikrshet) |
 | LeetCode | [leetcode.com/u/karthikrshet](https://leetcode.com/u/karthikrshet/) |
